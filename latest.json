@@ -1,8 +1,8 @@
 {
-  "version": "0.6.0",
-  "build": 19,
-  "minimumSystemVersion": "27.0",
-  "releaseURL": "https://github.com/Lincb522/GLEVIO/releases/tag/v0.6.0",
-  "downloadURL": "https://github.com/Lincb522/GLEVIO/releases/download/v0.6.0/GLEVIO.dmg",
-  "sha256": "e0ccb2c6c260910686d5c75bd30fbbab37fd9766246856916bb22752ce9ce0c9"
+  "version": "0.6.1",
+  "build": 20,
+  "minimumSystemVersion": "26.0",
+  "releaseURL": "https://github.com/Lincb522/GLEVIO/releases/tag/v0.6.1",
+  "downloadURL": "https://github.com/Lincb522/GLEVIO/releases/download/v0.6.1/GLEVIO.dmg",
+  "sha256": "a3f2cd0fbcb4af704efe74831d4fa74027dddad3f476f225dbfc470eb8e5eaaf"
 }
