@@ -6,18 +6,20 @@
     <img src="assets/wordmark.svg" width="228" alt="GLEVIO" />
   </picture>
   <p><b>把应用，放回顺手的地方。</b></p>
-  <p>适用于 macOS 26 的原生应用启动器</p>
+  <p>适用于 macOS 27 的原生应用启动器</p>
   <p>
-    <img src="https://img.shields.io/badge/macOS-26%2B-202126?logo=apple&amp;logoColor=white" alt="macOS 26 及以上" />
-    <img src="https://img.shields.io/badge/Apple_Silicon_%26_Intel-Universal-535966" alt="Apple Silicon 与 Intel 通用版本" />
+    <img src="https://img.shields.io/badge/macOS-27%2B-202126?logo=apple&amp;logoColor=white" alt="macOS 27 及以上" />
+    <img src="https://img.shields.io/badge/Apple_Silicon-arm64-535966" alt="Apple Silicon · arm64" />
     <img src="https://img.shields.io/github/v/release/Lincb522/GLEVIO?color=596be9&amp;label=版本" alt="最新版本" />
   </p>
-  <p><b><a href="https://github.com/Lincb522/GLEVIO/releases/latest/download/GLEVIO.dmg">下载 macOS 版</a></b> &nbsp; · &nbsp; <a href="https://github.com/Lincb522/GLEVIO/releases">版本记录</a> &nbsp; · &nbsp; <a href="https://github.com/Lincb522/GLEVIO/issues">反馈问题</a></p>
+  <p><b><a href="https://github.com/Lincb522/GLEVIO/releases/latest/download/GLEVIO.dmg">下载 Apple Silicon 版</a></b> &nbsp; · &nbsp; <a href="https://github.com/Lincb522/GLEVIO/releases">版本记录</a> &nbsp; · &nbsp; <a href="https://github.com/Lincb522/GLEVIO/issues">反馈问题</a></p>
   <br />
   <img src="assets/launcher.png" width="1080" alt="GLEVIO 应用网格，支持搜索、文件夹和分页" />
 </div>
 
-> **当前下载：0.4.2 · build 16** · [查看发行说明](https://github.com/Lincb522/GLEVIO/releases/tag/v0.4.2)
+> **GLEVIO 0.6.0 · build 19** 适用于 Apple Silicon 和 macOS 27.0 及以上。[查看发行说明](https://github.com/Lincb522/GLEVIO/releases/tag/v0.6.0)
+>
+> 使用 Intel Mac 或 macOS 26 的用户可继续下载 [0.4.2 通用版](https://github.com/Lincb522/GLEVIO/releases/tag/v0.4.2)。
 
 ## 熟悉的应用网格
 
@@ -26,11 +28,24 @@
 | 整理应用 | 调整外观 |
 | :--- | :--- |
 | 系统应用自动归类，支持拖动建立文件夹 | 文件夹可选毛玻璃或原生液态玻璃 |
-| 按名称排序、文件夹优先、自定义列数与图标大小 | 使用系统壁纸、自选图片或纯色背景 |
+| 按名称排序、文件夹优先、自定义列数与图标大小 | 液态玻璃背景支持浓厚、标准、轻透三档，也可选壁纸、图片或纯色 |
 | 智能整理先预览，可选择类别并撤销 | 图片背景可调模糊与暗度，设置自动保存 |
 | 将真实应用拖到 Dock，保留快捷入口 | 支持系统减少动态效果与减少透明度设置 |
 
-## 0.4.2 · 主界面直接排序
+## 0.6.0 · 经典抽屉与工作空间
+
+指针移到抽屉底部可展开工具栏。点击左下角的「…」打开更多工具。
+
+- **解散文件夹**　点击文件夹右上角的「解散」，或选中、打开文件夹后按 `⇧⌘G`。应用回到抽屉，底部工具栏可撤销。
+- **自适应网格**　按窗口可用高度和图标大小计算行数，够放一整行就会多显示一行。
+- **最近安装**　运行期间自动识别新安装的应用，蓝点在首次打开后消失。更新应用时保留文件夹归属。
+- **工作空间**　将常用的一组应用保存为工作空间，点一次依次启动。原来的文件夹和位置保持不变。
+- **快速搜索**　支持自定义别名、文件夹和英文拼写容错。输入 `@` 筛选正在运行的应用，按 `⌘1–9` 打开当前页对应结果。
+- **应用自定义**　右键固定到首页、查看信息、更换图标和名称、设置独立快捷键。自定义只在 GLEVIO 内生效。
+- **整理与恢复**　可批量移动或隐藏应用，查看重复安装和久未使用的应用。按规则和已有分类给出建议，确认后才移动。布局历史保留最近 15 份快照。
+- **唤醒与性能**　支持自定义快捷键、触发角和鼠标侧键。触控板捏合属于实验功能，默认关闭。应用目录改为增量扫描，翻页时预加载相邻页图标。
+
+## 主界面直接排序
 
 点击主界面底部的 **排序**，无需进入设置即可切换排列方式。选择会同步保存，文件夹内部和搜索结果也使用同一排序。
 
@@ -57,7 +72,7 @@
 | **常用应用优先** | 首页最多显示 6 个常用入口，保留文件夹归属；顺序在下次打开时更新，可随时关闭 |
 | **点击与拖动反馈** | 点击有按压动画，拖起后原位置留空；文件夹预览显示原本材质及内部应用图标 |
 | **应用启动交接** | 打开应用前先收起 GLEVIO，失败时恢复界面并显示原因 |
-| **设置重新分组** | 通用、排列、外观、智能整理、应用管理五页；按窗口宽度调整导航 |
+| **设置重新分组** | 通用、排列、外观、智能整理、应用管理五页；顶部切换设置分类 |
 | **agent 模型选择** | 分别配置 Codex / Claude 模型及处理强度，先用本机规则处理明确类别，再请求 agent |
 | **整理预览** | 展开完整应用清单，区分新建文件夹与加入已有类别文件夹，相同请求短时复用建议 |
 | **卸载权限处理** | 先移走应用本体，再处理关联数据；失败项目可重试，权限不足时提供系统「App 管理」入口 |
@@ -97,7 +112,7 @@ Dock 改进不修改系统全局偏好设置，系统自身的自动隐藏策略
 
 > 当前版本使用本地签名，尚未完成 Apple 公证。首次打开可能需要在「系统设置 → 隐私与安全」中确认允许，参见 [Apple 的打开说明](https://support.apple.com/zh-cn/102445)。当前 Release 同时提供 [SHA-256 校验文件](https://github.com/Lincb522/GLEVIO/releases/latest/download/SHA256SUMS.txt)。
 
-当前包已完成通用构建与包校验；排序菜单的实际交互、窄宽窗口表现，以及拖入安装与 Dock 首次触边仍待验证，详见 [发行说明](https://github.com/Lincb522/GLEVIO/releases/tag/v0.4.2)。
+本版已在 Apple Silicon Mac 上完成安装、布局迁移和签名校验。四指手势仍需在不同设备上验证。
 
 ---
 
